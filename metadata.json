@@ -1,0 +1,6 @@
+{
+  "name": "Zirveye Doğru",
+  "description": "15 soruluk ödül merdiveni, 4 joker ve özgün stüdyo atmosferiyle Türkçe bilgi yarışması oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
